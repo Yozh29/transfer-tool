@@ -1,0 +1,28 @@
+# Секреты и личные данные
+config.json
+.env
+*.env
+data/Номенклатура.xlsx
+Номенклатура.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Сборки PyInstaller
+build/
+dist/
+*.spec
